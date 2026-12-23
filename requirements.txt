@@ -1,0 +1,9 @@
+langchain
+langchain_community
+langchain-google-genai
+langchain-ollama
+pypdf
+docx2txt
+contractions
+emoji
+textblob
